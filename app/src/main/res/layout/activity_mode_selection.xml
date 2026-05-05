@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@color/backgroundColor"
+    android:padding="24dp">
+
+<!--    Container tengah-->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <!-- Judul -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pilih Mode"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/textDark"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Silakan pilih peran Anda"
+            android:textSize="14sp"
+            android:textColor="@color/textDark"
+            android:alpha="0.6"
+            android:layout_marginBottom="24dp"/>
+
+
+        <!-- Button Buyer -->
+        <LinearLayout
+            android:id="@+id/btnBuyer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/rounded_card"
+            android:elevation="6dp"
+            android:padding="18dp"
+            android:layout_marginBottom="16dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Buyer"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/textDark"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Mencari barang dan melihat penawaran"
+                android:textSize="14sp"
+                android:textColor="@color/textDark"
+                android:alpha="0.7"
+                android:layout_marginTop="4dp"/>
+        </LinearLayout>
+
+        <!-- Button Seller -->
+        <LinearLayout
+            android:id="@+id/btnSeller"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/rounded_card"
+            android:elevation="6dp"
+            android:padding="18dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Seller"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/textDark"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Memberikan penawaran ke buyer"
+                android:textSize="14sp"
+                android:textColor="@color/textDark"
+                android:alpha="0.7"
+                android:layout_marginTop="4dp"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">RequestMarket</string>
+
+    <string name="developer_name">Muhammad Fachri Wiryansyah</string>
+    <string name="nim">2410511096</string>
+
+    <string name="choose_mode">Pilih Mode Pengguna</string>
+    <string name="buyer_mode">Masuk sebagai Pembeli</string>
+    <string name="seller_mode">Masuk sebagai Penjual</string>
+
+    <string name="my_requests">Daftar Permintaan Saya</string>
+    <string name="add_request">Tambah Permintaan</string>
+
+    <string name="offer_form">Form Penawaran</string>
+    <string name="submit_offer">Kirim Penawaran</string>
+
+    <string name="contact_buyer">Hubungi Pembeli</string>
+    <string name="contact_seller">Hubungi Penjual</string>
+
+    <string name="offer_button">Beri Penawaran</string>
+    <string name="offer_list">Daftar Penawaran</string>
+</resources>
